@@ -1,5 +1,11 @@
 # Hi there, I'm Yan 👋
 
+**AI implementation in large companies. I lead. And I build.**
+
+Founder & CEO at [2BRAIN](https://2brain.pro). Head of LLM projects at Professionals 4.0. I lead teams, my own and the client's, and work on analysis, processes, engineering and infrastructure myself.
+
+[Website](https://2brain.pro) | [LinkedIn](https://www.linkedin.com/in/yshishenya/) | [X](https://x.com/yshishenya) | [Telegram, in Russian](https://t.me/ML_GPT) | [Threads](https://www.threads.com/@shishenyayan)
+
 AI Systems Architect & Engineer focused on autonomous agent runtimes, multi-agent orchestration, and prompt-to-UI workflows.
 
 ---
